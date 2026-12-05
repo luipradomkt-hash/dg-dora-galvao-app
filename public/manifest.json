@@ -1,0 +1,17 @@
+{
+  "name": "DG | Dora Galvão",
+  "short_name": "DG Boutique",
+  "description": "Curadoria de moda premium — peças selecionadas de marcas nacionais e internacionais.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f1e8",
+  "theme_color": "#914827",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/images/dg-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

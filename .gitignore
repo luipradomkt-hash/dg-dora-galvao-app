@@ -1,0 +1,28 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*
+.env*.local
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+
+# local lead database (contains customer emails)
+/data/
+
+# raw source files (assets already extracted into public/images/)
+Catalogo_Esther_2026.pptx
+DG_Boutique_Digital.html
+Capturar.PNG

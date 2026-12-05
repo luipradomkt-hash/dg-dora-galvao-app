@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --dg-bg: #f7f1e8;
+  --dg-surface: #fffdf9;
+  --dg-stage: #f0e5d8;
+  --dg-border: #e5d8c8;
+  --dg-ink: #432c22;
+  --dg-muted: #766256;
+  --dg-accent: #914827;
+  --dg-accent-hover: #7a3b1f;
+  --dg-on-accent: #fff8eb;
+}
+
+@theme inline {
+  --color-dg-bg: var(--dg-bg);
+  --color-dg-surface: var(--dg-surface);
+  --color-dg-stage: var(--dg-stage);
+  --color-dg-border: var(--dg-border);
+  --color-dg-ink: var(--dg-ink);
+  --color-dg-muted: var(--dg-muted);
+  --color-dg-accent: var(--dg-accent);
+  --color-dg-accent-hover: var(--dg-accent-hover);
+  --color-dg-on-accent: var(--dg-on-accent);
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-jakarta), Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: var(--dg-bg);
+  color: var(--dg-ink);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Hide scrollbars for horizontal chip rails while keeping touch scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Safe area helper for bottom navigation bar on iOS */
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
