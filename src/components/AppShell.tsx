@@ -323,19 +323,9 @@ export function AppShell() {
                 />
               </button>
 
-              <div className="flex flex-col items-center gap-3 bg-dg-bg px-4 pt-3 pb-1 sm:flex-row sm:justify-between sm:px-5 sm:py-3">
-                <p className="text-center text-[11px] text-dg-muted sm:text-left">
-                  Campanha editorial ilustrativa criada com IA.
-                </p>
-                <button
-                  type="button"
-                  onClick={() => switchTab("colecao")}
-                  className="flex min-h-11 w-full cursor-pointer items-center justify-center gap-2 rounded-xl bg-dg-accent px-5 text-xs font-semibold tracking-[0.12em] text-dg-on-accent uppercase transition hover:bg-dg-accent-hover active:scale-[0.98] sm:w-auto"
-                >
-                  Explorar coleção ({PRODUCTS.length} peças)
-                  <ArrowRight className="h-4 w-4" />
-                </button>
-              </div>
+              <p className="bg-dg-bg px-4 py-2 text-center text-[11px] text-dg-muted">
+                Campanha editorial ilustrativa criada com IA.
+              </p>
             </section>
 
             {/* Brand Values Strip */}
